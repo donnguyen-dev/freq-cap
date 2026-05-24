@@ -1,0 +1,19 @@
+node_modules/
+dist/
+*.log
+.env
+.env.local
+.DS_Store
+
+# Java build artifacts
+*.class
+*.jar
+target/
+build/
+.gradle/
+.idea/
+*.iml
+
+# k6 results
+k6-results/
+summary.json
